@@ -1,0 +1,3 @@
+PASS: 18 events, 4 filtered errors, evidence jump, 7 causal links, causal jump, 2 alternative hypotheses, no page errors, no HTTP requests
+PASS: 15 events, 3 task cards, 2 blockage cards, evidence link, expandable edges, no page errors or HTTP requests
+PASS: catalog, filters, findings, exact evidence jump and back, legacy and incomplete views, both policy evidence namespaces, mobile geometry, no HTTP requests, no page errors or CSP violations

@@ -1,0 +1,13 @@
+{
+  "schema": "afr.compare/1",
+  "firstDivergence": {
+    "left": 7,
+    "right": 7
+  },
+  "delta": {
+    "toolErrors": -3,
+    "toolCalls": -2,
+    "elapsedMs": -900
+  },
+  "limitations": "Structural comparison only; IDs and timing ignored for divergence. No semantic equivalence claim."
+}

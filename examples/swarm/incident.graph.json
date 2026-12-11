@@ -1,0 +1,199 @@
+{
+  "schema": "afr.swarm/1",
+  "mission": "0a816938-5122-44ea-b79c-fda121a4f5a5",
+  "integrity": {
+    "integrity": "valid",
+    "anchor": "not_checked",
+    "head": "a8627730667aecb77fc81d8309735ca70fa42211412cbc8c1bdf24d82e1f24e8",
+    "complete": true,
+    "events": 15,
+    "openTasks": [],
+    "openCalls": []
+  },
+  "outcome": "failed",
+  "agents": [
+    {
+      "agent": "2afeb6bf-6c7d-488a-a7ee-6d2633bd766b",
+      "role": "coordinator",
+      "evidence": 2
+    },
+    {
+      "agent": "4511807c-667a-4fcd-8d73-d4dc1103a72f",
+      "role": "worker",
+      "evidence": 3
+    },
+    {
+      "agent": "a131fcb2-95cb-4f4a-998c-24299dd80d82",
+      "role": "reviewer",
+      "evidence": 4
+    },
+    {
+      "agent": "a1192148-49a2-4cf3-8611-47b7c15ef1c8",
+      "role": "worker",
+      "evidence": 5
+    }
+  ],
+  "tasks": [
+    {
+      "task": "073442f3-31cd-4073-a847-9dcd1135f49d",
+      "from": "2afeb6bf-6c7d-488a-a7ee-6d2633bd766b",
+      "to": "4511807c-667a-4fcd-8d73-d4dc1103a72f",
+      "status": "failed",
+      "lastRecordedState": "failed",
+      "assignment": 6,
+      "start": 9,
+      "end": 12
+    },
+    {
+      "task": "c767be8f-19ee-4909-8898-406a16c5698d",
+      "from": "2afeb6bf-6c7d-488a-a7ee-6d2633bd766b",
+      "to": "a131fcb2-95cb-4f4a-998c-24299dd80d82",
+      "status": "blocked",
+      "lastRecordedState": "blocked",
+      "assignment": 7,
+      "start": null,
+      "end": 13
+    },
+    {
+      "task": "2080ddff-3444-4a9f-b061-02b6275c0f30",
+      "from": "2afeb6bf-6c7d-488a-a7ee-6d2633bd766b",
+      "to": "a1192148-49a2-4cf3-8611-47b7c15ef1c8",
+      "status": "blocked",
+      "lastRecordedState": "blocked",
+      "assignment": 8,
+      "start": null,
+      "end": 14
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 6,
+      "kind": "delegated_by",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "kind": "assigned_to",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 6,
+      "to": 9,
+      "kind": "acknowledged_assignment",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 9,
+      "to": 12,
+      "kind": "task_lifecycle",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 2,
+      "to": 7,
+      "kind": "delegated_by",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "kind": "assigned_to",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "kind": "declared_dependency",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 7,
+      "to": 13,
+      "kind": "task_lifecycle",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "kind": "declared_blocker",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 2,
+      "to": 8,
+      "kind": "delegated_by",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 5,
+      "to": 8,
+      "kind": "assigned_to",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "kind": "declared_dependency",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 8,
+      "to": 14,
+      "kind": "task_lifecycle",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "kind": "declared_blocker",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "kind": "task_scoped_tool",
+      "basis": "explicit_protocol_reference"
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "kind": "tool_lifecycle",
+      "basis": "explicit_protocol_reference"
+    }
+  ],
+  "findings": [
+    {
+      "rule": "declared_blockage",
+      "status": "observed_reference",
+      "task": 7,
+      "blocker": 6,
+      "evidence": [
+        6,
+        7,
+        12,
+        13
+      ],
+      "limitation": "The producer explicitly linked the blockage; this does not establish real-world root cause."
+    },
+    {
+      "rule": "declared_blockage",
+      "status": "observed_reference",
+      "task": 8,
+      "blocker": 7,
+      "evidence": [
+        7,
+        8,
+        13,
+        14
+      ],
+      "limitation": "The producer explicitly linked the blockage; this does not establish real-world root cause."
+    }
+  ],
+  "gaps": [],
+  "limitations": [
+    "All links and outcomes are producer-reported protocol evidence, not proof of causality or blame.",
+    "No dependency critical path, distributed clock synchronization or live agent adapters are implemented."
+  ]
+}

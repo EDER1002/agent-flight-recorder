@@ -1,0 +1,326 @@
+
+> @eder1002/agent-flight-recorder@0.3.0-dev.1 test
+> node --test
+
+TAP version 13
+# Subtest: graph links lifecycle and explicit retries without adjacency edges
+ok 1 - graph links lifecycle and explicit retries without adjacency edges
+  ---
+  duration_ms: 10.669004
+  type: 'test'
+  ...
+# Subtest: hypotheses provide alternatives and missing evidence, never proven cause
+ok 2 - hypotheses provide alternatives and missing evidence, never proven cause
+  ---
+  duration_ms: 1.587612
+  type: 'test'
+  ...
+# Subtest: branching retries remain siblings, not a linear chain
+ok 3 - branching retries remain siblings, not a linear chain
+  ---
+  duration_ms: 1.650548
+  type: 'test'
+  ...
+# Subtest: incomplete capture preserves open attempt and unknown outcome
+ok 4 - incomplete capture preserves open attempt and unknown outcome
+  ---
+  duration_ms: 1.510786
+  type: 'test'
+  ...
+# Subtest: recovery is not proof of root cause or stall
+ok 5 - recovery is not proof of root cause or stall
+  ---
+  duration_ms: 2.110995
+  type: 'test'
+  ...
+# Subtest: graph validates trusted head and rejects tampering
+ok 6 - graph validates trusted head and rejects tampering
+  ---
+  duration_ms: 4.163631
+  type: 'test'
+  ...
+# Subtest: unrelated calls with identical group remain unrelated
+ok 7 - unrelated calls with identical group remain unrelated
+  ---
+  duration_ms: 1.882188
+  type: 'test'
+  ...
+# Subtest: CLI graph is read-only and returns valid JSON
+ok 8 - CLI graph is read-only and returns valid JSON
+  ---
+  duration_ms: 86.167064
+  type: 'test'
+  ...
+# Subtest: HTML report includes causal evidence and limitations
+ok 9 - HTML report includes causal evidence and limitations
+  ---
+  duration_ms: 2.494274
+  type: 'test'
+  ...
+# Subtest: opt-in disabled by default
+ok 10 - opt-in disabled by default
+  ---
+  duration_ms: 3.761372
+  type: 'test'
+  ...
+# Subtest: rejects arbitrary keys and secret text
+ok 11 - rejects arbitrary keys and secret text
+  ---
+  duration_ms: 1.46713
+  type: 'test'
+  ...
+# Subtest: caller cannot mutate stored event
+ok 12 - caller cannot mutate stored event
+  ---
+  duration_ms: 0.312533
+  type: 'test'
+  ...
+# Subtest: chain and trusted head
+ok 13 - chain and trusted head
+  ---
+  duration_ms: 5.629738
+  type: 'test'
+  ...
+# Subtest: altered body fails
+ok 14 - altered body fails
+  ---
+  duration_ms: 1.007444
+  type: 'test'
+  ...
+# Subtest: deleted/reordered records fail
+ok 15 - deleted/reordered records fail
+  ---
+  duration_ms: 2.502176
+  type: 'test'
+  ...
+# Subtest: valid prefix explicitly incomplete
+ok 16 - valid prefix explicitly incomplete
+  ---
+  duration_ms: 5.040838
+  type: 'test'
+  ...
+# Subtest: invalid lifecycle rejected without poisoning recorder
+ok 17 - invalid lifecycle rejected without poisoning recorder
+  ---
+  duration_ms: 0.704927
+  type: 'test'
+  ...
+# Subtest: invalid retry link rejected
+ok 18 - invalid retry link rejected
+  ---
+  duration_ms: 0.659067
+  type: 'test'
+  ...
+# Subtest: interleaved calls tracked independently
+ok 19 - interleaved calls tracked independently
+  ---
+  duration_ms: 1.198263
+  type: 'test'
+  ...
+# Subtest: incident yields observed lineage and inferred stall
+ok 20 - incident yields observed lineage and inferred stall
+  ---
+  duration_ms: 3.87239
+  type: 'test'
+  ...
+# Subtest: same tool category alone is not a retry chain
+ok 21 - same tool category alone is not a retry chain
+  ---
+  duration_ms: 2.778955
+  type: 'test'
+  ...
+# Subtest: branching retries are not a linear chain
+ok 22 - branching retries are not a linear chain
+  ---
+  duration_ms: 0.702193
+  type: 'test'
+  ...
+# Subtest: advancement suppresses possible stall
+ok 23 - advancement suppresses possible stall
+  ---
+  duration_ms: 0.667941
+  type: 'test'
+  ...
+# Subtest: missing progress has explicit caveat
+ok 24 - missing progress has explicit caveat
+  ---
+  duration_ms: 0.577444
+  type: 'test'
+  ...
+# Subtest: recovery is not proof of mission success
+ok 25 - recovery is not proof of mission success
+  ---
+  duration_ms: 0.460336
+  type: 'test'
+  ...
+# Subtest: comparison ignores random IDs
+ok 26 - comparison ignores random IDs
+  ---
+  duration_ms: 10.354544
+  type: 'test'
+  ...
+# Subtest: save/load, exclusive creation and mode
+ok 27 - save/load, exclusive creation and mode
+  ---
+  duration_ms: 3.825949
+  type: 'test'
+  ...
+# Subtest: rejects symlink input and output
+ok 28 - rejects symlink input and output
+  ---
+  duration_ms: 1.792582
+  type: 'test'
+  ...
+# Subtest: malformed, invalid UTF-8 and truncated line rejected
+ok 29 - malformed, invalid UTF-8 and truncated line rejected
+  ---
+  duration_ms: 2.838085
+  type: 'test'
+  ...
+# Subtest: oversized and directory inputs rejected
+ok 30 - oversized and directory inputs rejected
+  ---
+  duration_ms: 29.799871
+  type: 'test'
+  ...
+# Subtest: monotonic clock enforcement
+ok 31 - monotonic clock enforcement
+  ---
+  duration_ms: 0.273054
+  type: 'test'
+  ...
+# Subtest: report offline and contains evidence
+ok 32 - report offline and contains evidence
+  ---
+  duration_ms: 1.951694
+  type: 'test'
+  ...
+# Subtest: real CLI replay is read-only and verify fails on corruption
+ok 33 - real CLI replay is read-only and verify fails on corruption
+  ---
+  duration_ms: 279.245737
+  type: 'test'
+  ...
+# Subtest: journal persists a valid prefix before explicit close
+ok 34 - journal persists a valid prefix before explicit close
+  ---
+  duration_ms: 6.264469
+  type: 'test'
+  ...
+# Subtest: disabled journal never creates a file
+ok 35 - disabled journal never creates a file
+  ---
+  duration_ms: 0.301275
+  type: 'test'
+  ...
+# Subtest: old observed checkpoint does not establish final progress
+ok 36 - old observed checkpoint does not establish final progress
+  ---
+  duration_ms: 0.395659
+  type: 'test'
+  ...
+# Subtest: swarm opt-in disabled
+ok 37 - swarm opt-in disabled
+  ---
+  duration_ms: 4.38803
+  type: 'test'
+  ...
+# Subtest: explicit downstream blockage remains a reference, not proof
+ok 38 - explicit downstream blockage remains a reference, not proof
+  ---
+  duration_ms: 4.29565
+  type: 'test'
+  ...
+# Subtest: completed prerequisites link across agents
+ok 39 - completed prerequisites link across agents
+  ---
+  duration_ms: 3.891298
+  type: 'test'
+  ...
+# Subtest: incomplete mission open task and tool unknown
+ok 40 - incomplete mission open task and tool unknown
+  ---
+  duration_ms: 0.934955
+  type: 'test'
+  ...
+# Subtest: wrong assigned agent rejected without poisoning recorder
+ok 41 - wrong assigned agent rejected without poisoning recorder
+  ---
+  duration_ms: 0.960363
+  type: 'test'
+  ...
+# Subtest: forward, self and duplicate dependency references rejected
+ok 42 - forward, self and duplicate dependency references rejected
+  ---
+  duration_ms: 1.295411
+  type: 'test'
+  ...
+# Subtest: cannot start dependent task before successful prerequisite
+ok 43 - cannot start dependent task before successful prerequisite
+  ---
+  duration_ms: 1.258395
+  type: 'test'
+  ...
+# Subtest: blockage requires explicit direct failed dependency
+ok 44 - blockage requires explicit direct failed dependency
+  ---
+  duration_ms: 2.201682
+  type: 'test'
+  ...
+# Subtest: tool cannot be closed under wrong task or agent
+ok 45 - tool cannot be closed under wrong task or agent
+  ---
+  duration_ms: 2.419241
+  type: 'test'
+  ...
+# Subtest: terminal mission cannot conceal open tasks
+ok 46 - terminal mission cannot conceal open tasks
+  ---
+  duration_ms: 1.439048
+  type: 'test'
+  ...
+# Subtest: schema rejects secrets, extra fields, duplicate agents and accessor data
+ok 47 - schema rejects secrets, extra fields, duplicate agents and accessor data
+  ---
+  duration_ms: 2.556288
+  type: 'test'
+  ...
+# Subtest: hash chain rejects mutation and trusted head mismatch
+ok 48 - hash chain rejects mutation and trusted head mismatch
+  ---
+  duration_ms: 2.077674
+  type: 'test'
+  ...
+# Subtest: snapshot exclusive, no mutation, v1 and v2 isolated
+ok 49 - snapshot exclusive, no mutation, v1 and v2 isolated
+  ---
+  duration_ms: 12.663862
+  type: 'test'
+  ...
+# Subtest: CLI graph is read-only and report links evidence
+ok 50 - CLI graph is read-only and report links evidence
+  ---
+  duration_ms: 201.074858
+  type: 'test'
+  ...
+# Subtest: independent tasks never acquire dependency edges from time adjacency
+ok 51 - independent tasks never acquire dependency edges from time adjacency
+  ---
+  duration_ms: 0.511333
+  type: 'test'
+  ...
+# Subtest: bundled swarm fixtures exercise distinct terminal outcomes
+ok 52 - bundled swarm fixtures exercise distinct terminal outcomes
+  ---
+  duration_ms: 1.892213
+  type: 'test'
+  ...
+1..52
+# tests 52
+# suites 0
+# pass 52
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 468.082753

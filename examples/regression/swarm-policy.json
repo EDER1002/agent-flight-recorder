@@ -1,0 +1,12 @@
+{
+  "schema": "afr.regression-policy/1",
+  "protocol": 2,
+  "scenario": "demo",
+  "requireCompleted": true,
+  "maxToolErrors": 0,
+  "maxBlockedTasks": 0,
+  "maxElapsedIncreaseMs": null,
+  "maxToolCallsIncrease": null,
+  "maxFailedTasks": 0,
+  "maxCancelledTasks": 0
+}

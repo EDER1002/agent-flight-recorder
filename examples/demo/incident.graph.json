@@ -1,0 +1,323 @@
+{
+  "schema": "afr.causal/1",
+  "mission": "add6365e-a6b9-49f7-a58d-ecec91d07893",
+  "integrity": {
+    "integrity": "valid",
+    "anchor": "not_checked",
+    "complete": true,
+    "head": "49be2b0af9d592548caa52d5a529870f82ed7e62669b7d95a8fb9a45a30a3be3",
+    "events": 18,
+    "openCalls": []
+  },
+  "nodes": [
+    {
+      "seq": 1,
+      "ms": 0,
+      "type": "mission.start",
+      "data": {
+        "scenario": "demo"
+      }
+    },
+    {
+      "seq": 2,
+      "ms": 100,
+      "type": "tool.start",
+      "data": {
+        "call": "7db928c6-1ae3-4fea-8fe3-f1981361c048",
+        "operation": "test",
+        "group": "058a68ab-83b2-4ca3-a9cb-d0f1cc41ab2f",
+        "retryOf": null
+      }
+    },
+    {
+      "seq": 3,
+      "ms": 200,
+      "type": "tool.end",
+      "data": {
+        "call": "7db928c6-1ae3-4fea-8fe3-f1981361c048",
+        "outcome": "error",
+        "error": "dependency"
+      }
+    },
+    {
+      "seq": 4,
+      "ms": 300,
+      "type": "checkpoint",
+      "data": {
+        "state": "unchanged",
+        "verification": "observed"
+      }
+    },
+    {
+      "seq": 5,
+      "ms": 400,
+      "type": "decision",
+      "data": {
+        "action": "retry"
+      }
+    },
+    {
+      "seq": 6,
+      "ms": 500,
+      "type": "tool.start",
+      "data": {
+        "call": "359ea16f-f6b1-4c9d-b51c-fbb5de67eaff",
+        "operation": "test",
+        "group": "058a68ab-83b2-4ca3-a9cb-d0f1cc41ab2f",
+        "retryOf": "7db928c6-1ae3-4fea-8fe3-f1981361c048"
+      }
+    },
+    {
+      "seq": 7,
+      "ms": 600,
+      "type": "tool.end",
+      "data": {
+        "call": "359ea16f-f6b1-4c9d-b51c-fbb5de67eaff",
+        "outcome": "error",
+        "error": "dependency"
+      }
+    },
+    {
+      "seq": 8,
+      "ms": 700,
+      "type": "checkpoint",
+      "data": {
+        "state": "unchanged",
+        "verification": "observed"
+      }
+    },
+    {
+      "seq": 9,
+      "ms": 800,
+      "type": "decision",
+      "data": {
+        "action": "retry"
+      }
+    },
+    {
+      "seq": 10,
+      "ms": 900,
+      "type": "tool.start",
+      "data": {
+        "call": "0b591098-8144-4b08-8201-1bfda0a8c0b4",
+        "operation": "test",
+        "group": "058a68ab-83b2-4ca3-a9cb-d0f1cc41ab2f",
+        "retryOf": "359ea16f-f6b1-4c9d-b51c-fbb5de67eaff"
+      }
+    },
+    {
+      "seq": 11,
+      "ms": 1000,
+      "type": "tool.end",
+      "data": {
+        "call": "0b591098-8144-4b08-8201-1bfda0a8c0b4",
+        "outcome": "error",
+        "error": "dependency"
+      }
+    },
+    {
+      "seq": 12,
+      "ms": 1100,
+      "type": "checkpoint",
+      "data": {
+        "state": "unchanged",
+        "verification": "observed"
+      }
+    },
+    {
+      "seq": 13,
+      "ms": 1200,
+      "type": "decision",
+      "data": {
+        "action": "retry"
+      }
+    },
+    {
+      "seq": 14,
+      "ms": 1300,
+      "type": "tool.start",
+      "data": {
+        "call": "7c9ca65d-c09e-4c8a-a9dd-7434269071c5",
+        "operation": "test",
+        "group": "058a68ab-83b2-4ca3-a9cb-d0f1cc41ab2f",
+        "retryOf": "0b591098-8144-4b08-8201-1bfda0a8c0b4"
+      }
+    },
+    {
+      "seq": 15,
+      "ms": 1400,
+      "type": "tool.end",
+      "data": {
+        "call": "7c9ca65d-c09e-4c8a-a9dd-7434269071c5",
+        "outcome": "error",
+        "error": "dependency"
+      }
+    },
+    {
+      "seq": 16,
+      "ms": 1500,
+      "type": "checkpoint",
+      "data": {
+        "state": "unchanged",
+        "verification": "observed"
+      }
+    },
+    {
+      "seq": 17,
+      "ms": 1600,
+      "type": "decision",
+      "data": {
+        "action": "retry"
+      }
+    },
+    {
+      "seq": 18,
+      "ms": 1700,
+      "type": "mission.end",
+      "data": {
+        "outcome": "failed"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 3,
+      "kind": "tool_lifecycle",
+      "basis": "protocol_call_id"
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "kind": "retry_of",
+      "basis": "producer_reference"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "kind": "tool_lifecycle",
+      "basis": "protocol_call_id"
+    },
+    {
+      "from": 7,
+      "to": 10,
+      "kind": "retry_of",
+      "basis": "producer_reference"
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "kind": "tool_lifecycle",
+      "basis": "protocol_call_id"
+    },
+    {
+      "from": 11,
+      "to": 14,
+      "kind": "retry_of",
+      "basis": "producer_reference"
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "kind": "tool_lifecycle",
+      "basis": "protocol_call_id"
+    }
+  ],
+  "families": [
+    {
+      "root": 2,
+      "attempts": [
+        {
+          "start": 2,
+          "end": 3,
+          "outcome": "error",
+          "parent": null
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "outcome": "error",
+          "parent": 2
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "outcome": "error",
+          "parent": 6
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "outcome": "error",
+          "parent": 10
+        }
+      ],
+      "branching": false,
+      "evidence": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "stall-2",
+      "rule": "stall/1",
+      "status": "plausible_not_proven",
+      "evidence": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "claim": "A retry chain may be stalled.",
+      "alternatives": [
+        {
+          "claim": "The producer changed inputs or environmental conditions between retries.",
+          "status": "not_assessable",
+          "missing": "Comparable authorized input or environment fingerprints."
+        },
+        {
+          "claim": "Progress occurred outside the recorded checkpoint scope.",
+          "status": "not_assessable",
+          "missing": "Scoped independently verified progress measurements."
+        }
+      ],
+      "nextCheck": "Measure a scoped checkpoint and verify whether the failing condition changed before another retry."
+    }
+  ],
+  "gaps": [
+    {
+      "kind": "unscoped_context",
+      "evidence": [
+        4,
+        5,
+        8,
+        9,
+        12,
+        13,
+        16,
+        17
+      ],
+      "reason": "Schema v1 decisions and checkpoints do not identify a call or agent; no causal edge is asserted."
+    }
+  ],
+  "limitations": [
+    "Edges represent recorded protocol linkage, not independently established causation.",
+    "Producer references can be inaccurate; a matched trusted head does not validate real-world claims.",
+    "No cross-agent links or dependency critical path can be derived from schema v1."
+  ]
+}

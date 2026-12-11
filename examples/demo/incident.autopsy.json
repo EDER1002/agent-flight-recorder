@@ -1,0 +1,58 @@
+{
+  "schema": "afr.autopsy/1",
+  "mission": "add6365e-a6b9-49f7-a58d-ecec91d07893",
+  "integrity": {
+    "integrity": "valid",
+    "anchor": "not_checked",
+    "complete": true,
+    "head": "49be2b0af9d592548caa52d5a529870f82ed7e62669b7d95a8fb9a45a30a3be3",
+    "events": 18,
+    "openCalls": []
+  },
+  "outcome": "failed",
+  "metrics": {
+    "events": 18,
+    "toolCalls": 4,
+    "toolErrors": 4,
+    "elapsedMs": 1700
+  },
+  "findings": [
+    {
+      "rule": "retry_chain",
+      "confidence": "observed",
+      "evidence": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15
+      ],
+      "statement": "4 failed attempts linked by explicit retry references.",
+      "limitations": "Retry linkage is supplied by the producer; it does not prove identical inputs.",
+      "next": "Inspect the linked calls and change the failing condition."
+    },
+    {
+      "rule": "possible_stall",
+      "confidence": "inferred",
+      "evidence": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15
+      ],
+      "statement": "Repeated error class without a recorded advancement in the retry interval.",
+      "limitations": "Observed unchanged checkpoint recorded; unrecorded progress may exist.",
+      "next": "Record an independently measured checkpoint before the next retry."
+    }
+  ]
+}

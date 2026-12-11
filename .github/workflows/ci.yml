@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci --offline --ignore-scripts
+      - run: npm run check
+      - run: npm test
+      - run: python3 test/tui-pty.py
+      - run: npm run benchmark
+      - run: npm pack --dry-run
+      - run: bash test/package-smoke.sh

@@ -1,0 +1,2 @@
+PASS: PTY finding navigation, evidence cycling, filter, quit and terminal restoration
+PASS: PTY policy evidence, Ctrl-C and terminal restoration

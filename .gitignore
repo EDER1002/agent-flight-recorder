@@ -1,0 +1,30 @@
+node_modules/
+local-demo/
+*.tgz
+.env
+.env.*
+coverage/
+
+# Local signing material and evidence
+*.pem
+*.bundle.json
+local-evidence/
+
+# Capture exports are private unless explicitly bundled synthetic fixtures.
+*.jsonl
+!examples/demo/incident.jsonl
+!examples/demo/recovery.jsonl
+!examples/demo/incomplete.jsonl
+!examples/swarm/incident.jsonl
+!examples/swarm/recovery.jsonl
+!examples/swarm/incomplete.jsonl
+*.html
+!examples/demo/incident.html
+!examples/swarm/incident.html
+!examples/dashboard/catalog.html
+!examples/dashboard/policy.html
+*.key
+*.p12
+*.pfx
+*.log
+*.zip

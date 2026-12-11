@@ -1,0 +1,30 @@
+AFR / FLIGHT RECORDER | FAILED
+Protocol 2 | 15 events | Integrity: valid | COMPLETE
+Anchor: not_checked | Local / read-only
+1:[TIMELINE]  2:findings  3:links  4:tasks
+----------------------------------------------------------------------------------------------------
+> #1 +0ms mission.start                        | Event #1 | mission.start                           
+  #2 +100ms agent.register                     | Elapsed: 0 ms                                      
+  #3 +200ms agent.register                     | scenario: "demo"                                   
+  #4 +300ms agent.register                     | Hash: 464714120fafbfe6cdc1fccdeb2f0c5386a91a18c0fbe
+  #5 +400ms agent.register                     | f604005b5d71845de1f                                
+  #6 +500ms task.assign                        | Evidence: #1                                       
+  #7 +600ms task.assign                        |                                                    
+  #8 +700ms task.assign                        |                                                    
+  #9 +800ms task.start                         |                                                    
+  #10 +900ms tool.start                        |                                                    
+  #11 +1000ms tool.end !                       |                                                    
+  #12 +1100ms task.end !                       |                                                    
+  #13 +1200ms task.blocked !                   |                                                    
+  #14 +1300ms task.blocked !                   |                                                    
+  #15 +1400ms mission.end !                    |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+timeline: 1/15 | detail 1/6
+Tab/1-5 view | Up/Down select | Enter evidence | n next | b back
+f errors | Left/Right detail scroll | Home/End | q quit

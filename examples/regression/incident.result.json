@@ -1,0 +1,139 @@
+{
+  "schema": "afr.regression/1",
+  "policy": {
+    "schema": "afr.regression-policy/1",
+    "protocol": 2,
+    "scenario": "demo",
+    "requireCompleted": true,
+    "maxToolErrors": 0,
+    "maxBlockedTasks": 0,
+    "maxFailedTasks": 0,
+    "maxCancelledTasks": 0,
+    "maxElapsedIncreaseMs": null,
+    "maxToolCallsIncrease": null
+  },
+  "policySha256": "b96ce89bd13ddebf67fa6ea17bc4d9aa6582e869bdccca7766896a810634f9c8",
+  "baseline": {
+    "protocol": 2,
+    "scenario": "demo",
+    "mission": "aba2df44-86ad-429a-9dc8-7ea06f784031",
+    "integrity": {
+      "integrity": "valid",
+      "anchor": "not_checked",
+      "head": "11da5a1bf84dffecbf898e53ccdf8e31dc445e8f0c6f291347e9d4da3696a9fa",
+      "complete": true,
+      "events": 17,
+      "openTasks": [],
+      "openCalls": []
+    },
+    "outcome": "completed",
+    "metrics": {
+      "toolCalls": 1,
+      "toolErrors": 0,
+      "blockedTasks": 0,
+      "failedTasks": 0,
+      "cancelledTasks": 0,
+      "elapsedMs": 1600
+    }
+  },
+  "candidate": {
+    "protocol": 2,
+    "scenario": "demo",
+    "mission": "0a816938-5122-44ea-b79c-fda121a4f5a5",
+    "integrity": {
+      "integrity": "valid",
+      "anchor": "not_checked",
+      "head": "a8627730667aecb77fc81d8309735ca70fa42211412cbc8c1bdf24d82e1f24e8",
+      "complete": true,
+      "events": 15,
+      "openTasks": [],
+      "openCalls": []
+    },
+    "outcome": "failed",
+    "metrics": {
+      "toolCalls": 1,
+      "toolErrors": 1,
+      "blockedTasks": 2,
+      "failedTasks": 1,
+      "cancelledTasks": 0,
+      "elapsedMs": 1400
+    }
+  },
+  "verdict": "fail",
+  "rules": [
+    {
+      "rule": "candidate_completed",
+      "status": "fail",
+      "actual": "failed",
+      "threshold": "completed",
+      "evidence": {
+        "baseline": [],
+        "candidate": [
+          15
+        ]
+      },
+      "reason": "Producer-reported terminal outcome only."
+    },
+    {
+      "rule": "maxToolErrors",
+      "status": "fail",
+      "actual": 1,
+      "threshold": 0,
+      "evidence": {
+        "baseline": [],
+        "candidate": [
+          11,
+          15
+        ]
+      },
+      "reason": "Recorded total; not independent proof of task success."
+    },
+    {
+      "rule": "maxBlockedTasks",
+      "status": "fail",
+      "actual": 2,
+      "threshold": 0,
+      "evidence": {
+        "baseline": [],
+        "candidate": [
+          13,
+          14,
+          15
+        ]
+      },
+      "reason": "Recorded total; not independent proof of task success."
+    },
+    {
+      "rule": "maxFailedTasks",
+      "status": "fail",
+      "actual": 1,
+      "threshold": 0,
+      "evidence": {
+        "baseline": [],
+        "candidate": [
+          12,
+          15
+        ]
+      },
+      "reason": "Recorded total; not independent proof of task success."
+    },
+    {
+      "rule": "maxCancelledTasks",
+      "status": "pass",
+      "actual": 0,
+      "threshold": 0,
+      "evidence": {
+        "baseline": [],
+        "candidate": [
+          15
+        ]
+      },
+      "reason": "Recorded total; not independent proof of task success."
+    }
+  ],
+  "limitations": [
+    "Operator must establish equivalent task, inputs, conditions and instrumentation; matching protocol and scenario do not establish semantic equivalence.",
+    "Pass means recorded acceptance rules passed, not proof of real-world success or improvement.",
+    "An incomplete baseline or candidate cannot support relative efficiency claims. External trust is checked only when explicit heads are supplied."
+  ]
+}

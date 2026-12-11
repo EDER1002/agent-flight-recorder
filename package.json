@@ -1,0 +1,50 @@
+{
+  "name": "@eder1002/agent-flight-recorder",
+  "version": "1.0.0-rc.3",
+  "description": "Evidence-first, offline agent mission forensics",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "afr": "bin/afr.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./causal": "./src/causal.js",
+    "./swarm": "./src/swarm.js",
+    "./bundle": "./src/bundle.js",
+    "./regression": "./src/regression.js",
+    "./tui": "./src/tui.js",
+    "./dashboard": "./src/dashboard.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check src/index.js && node --check src/report.js && node --check bin/afr.js && node --check src/causal.js && node --check src/swarm.js && node --check src/bundle.js && node --check src/regression.js && node --check src/tui.js && node --check src/dashboard.js",
+    "demo": "node bin/afr.js demo",
+    "benchmark": "node test/benchmark.js"
+  },
+  "license": "MIT",
+  "files": [
+    "src",
+    "bin",
+    "docs",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ],
+  "keywords": [
+    "ai-agents",
+    "forensics",
+    "observability",
+    "event-log",
+    "ed25519",
+    "regression-testing",
+    "offline",
+    "multi-agent"
+  ]
+}

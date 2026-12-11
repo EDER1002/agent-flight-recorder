@@ -1,0 +1,12 @@
+import {performance} from 'node:perf_hooks';
+import {Recorder,newId,verify} from '../src/index.js';
+import {causalGraph} from '../src/causal.js';
+import {SwarmRecorder,swarmGraph} from '../src/swarm.js';
+const measure=(label,fn)=>{const start=performance.now();const value=fn();return {label,ms:Number((performance.now()-start).toFixed(2)),value};};
+const r=new Recorder({enabled:true,clock:()=>0});const group=newId();let retryOf=null;
+const a=measure('v1 record 9998 events + start/end',()=>{for(let i=0;i<4999;i++){const call=newId();r.record('tool.start',{call,group,operation:'test',retryOf},0);r.record('tool.end',{call,outcome:'error',error:'dependency'},0);retryOf=call;}r.record('mission.end',{outcome:'failed'},0);return r.events().length;});
+const es=r.events();const b=measure('v1 verify',()=>verify(es).events);const c=measure('v1 causal graph',()=>causalGraph(es).edges.length);
+const s=new SwarmRecorder({enabled:true});const agent=newId();s.record('agent.register',{agent,role:'worker'},0);
+const d=measure('v2 record 3332 tasks',()=>{for(let i=0;i<3332;i++){const task=newId();s.record('task.assign',{task,from:agent,to:agent,dependsOn:[]},0);s.record('task.start',{task,agent},0);s.record('task.end',{task,agent,outcome:'completed'},0);}s.record('mission.end',{outcome:'completed'},0);return s.events().length;});
+const se=s.events();const e=measure('v2 graph',()=>swarmGraph(se).edges.length);
+console.log(JSON.stringify({node:process.version,platform:process.platform,scope:'single in-memory synthetic run; no fsync or real agents',measurements:[a,b,c,d,e]},null,2));

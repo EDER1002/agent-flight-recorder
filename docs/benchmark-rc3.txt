@@ -1,0 +1,36 @@
+
+> @eder1002/agent-flight-recorder@1.0.0-rc.3 benchmark
+> node test/benchmark.js
+
+{
+  "node": "v22.16.0",
+  "platform": "linux",
+  "scope": "single in-memory synthetic run; no fsync or real agents",
+  "measurements": [
+    {
+      "label": "v1 record 9998 events + start/end",
+      "ms": 372.64,
+      "value": 10000
+    },
+    {
+      "label": "v1 verify",
+      "ms": 118.39,
+      "value": 10000
+    },
+    {
+      "label": "v1 causal graph",
+      "ms": 243.59,
+      "value": 9997
+    },
+    {
+      "label": "v2 record 3332 tasks",
+      "ms": 272.98,
+      "value": 9999
+    },
+    {
+      "label": "v2 graph",
+      "ms": 134.38,
+      "value": 9996
+    }
+  ]
+}

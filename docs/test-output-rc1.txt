@@ -1,0 +1,740 @@
+
+> @eder1002/agent-flight-recorder@1.0.0-rc.1 test
+> node --test test/*.test.js
+
+TAP version 13
+# Subtest: signed swarm evidence verifies against an independent fingerprint
+ok 1 - signed swarm evidence verifies against an independent fingerprint
+  ---
+  duration_ms: 11.90885
+  type: 'test'
+  ...
+# Subtest: legacy v1 trace signs and extracts exact original bytes
+ok 2 - legacy v1 trace signs and extracts exact original bytes
+  ---
+  duration_ms: 8.025253
+  type: 'test'
+  ...
+# Subtest: inspection does not trust the bundled public key
+ok 3 - inspection does not trust the bundled public key
+  ---
+  duration_ms: 5.812676
+  type: 'test'
+  ...
+# Subtest: valid incomplete trace remains explicitly incomplete after signing
+ok 4 - valid incomplete trace remains explicitly incomplete after signing
+  ---
+  duration_ms: 77.427881
+  type: 'test'
+  ...
+# Subtest: replacement bundle signed by another valid key fails original pin
+ok 5 - replacement bundle signed by another valid key fails original pin
+  ---
+  duration_ms: 80.091391
+  type: 'test'
+  ...
+# Subtest: tampered signed metadata rejected
+ok 6 - tampered signed metadata rejected
+  ---
+  duration_ms: 14.408643
+  type: 'test'
+  ...
+# Subtest: tampered trace bytes rejected before extraction
+ok 7 - tampered trace bytes rejected before extraction
+  ---
+  duration_ms: 5.486051
+  type: 'test'
+  ...
+# Subtest: tampered signature rejected
+ok 8 - tampered signature rejected
+  ---
+  duration_ms: 38.406836
+  type: 'test'
+  ...
+# Subtest: validly signed false metadata rejected against actual trace
+ok 9 - validly signed false metadata rejected against actual trace
+  ---
+  duration_ms: 7.439387
+  type: 'test'
+  ...
+# Subtest: noncanonical envelope and extra fields rejected
+ok 10 - noncanonical envelope and extra fields rejected
+  ---
+  duration_ms: 31.321585
+  type: 'test'
+  ...
+# Subtest: corrupt trace cannot be signed
+ok 11 - corrupt trace cannot be signed
+  ---
+  duration_ms: 3.130307
+  type: 'test'
+  ...
+# Subtest: duplicate trace keys and invalid UTF-8 refused
+ok 12 - duplicate trace keys and invalid UTF-8 refused
+  ---
+  duration_ms: 3.287875
+  type: 'test'
+  ...
+# Subtest: private key permissions, type and fingerprint enforced
+ok 13 - private key permissions, type and fingerprint enforced
+  ---
+  duration_ms: 5.5776
+  type: 'test'
+  ...
+# Subtest: no overwrite and final symlink protection
+ok 14 - no overwrite and final symlink protection
+  ---
+  duration_ms: 44.122064
+  type: 'test'
+  ...
+# Subtest: bundle does not contain private key; verify and inspect are read-only
+ok 15 - bundle does not contain private key; verify and inspect are read-only
+  ---
+  duration_ms: 8.602807
+  type: 'test'
+  ...
+# Subtest: CLI roundtrip and wrong pin fail closed
+ok 16 - CLI roundtrip and wrong pin fail closed
+  ---
+  duration_ms: 310.255568
+  type: 'test'
+  ...
+# Subtest: oversized inputs rejected before parsing; directories refused
+ok 17 - oversized inputs rejected before parsing; directories refused
+  ---
+  duration_ms: 12.306431
+  type: 'test'
+  ...
+# Subtest: public key substitution and noncanonical base64 rejected
+ok 18 - public key substitution and noncanonical base64 rejected
+  ---
+  duration_ms: 17.489013
+  type: 'test'
+  ...
+# Subtest: signed incomplete capture cannot be promoted to complete by rewriting manifest
+ok 19 - signed incomplete capture cannot be promoted to complete by rewriting manifest
+  ---
+  duration_ms: 5.698163
+  type: 'test'
+  ...
+# Subtest: graph links lifecycle and explicit retries without adjacency edges
+ok 20 - graph links lifecycle and explicit retries without adjacency edges
+  ---
+  duration_ms: 6.841893
+  type: 'test'
+  ...
+# Subtest: hypotheses provide alternatives and missing evidence, never proven cause
+ok 21 - hypotheses provide alternatives and missing evidence, never proven cause
+  ---
+  duration_ms: 1.566119
+  type: 'test'
+  ...
+# Subtest: branching retries remain siblings, not a linear chain
+ok 22 - branching retries remain siblings, not a linear chain
+  ---
+  duration_ms: 1.198694
+  type: 'test'
+  ...
+# Subtest: incomplete capture preserves open attempt and unknown outcome
+ok 23 - incomplete capture preserves open attempt and unknown outcome
+  ---
+  duration_ms: 0.667641
+  type: 'test'
+  ...
+# Subtest: recovery is not proof of root cause or stall
+ok 24 - recovery is not proof of root cause or stall
+  ---
+  duration_ms: 0.896937
+  type: 'test'
+  ...
+# Subtest: graph validates trusted head and rejects tampering
+ok 25 - graph validates trusted head and rejects tampering
+  ---
+  duration_ms: 3.545926
+  type: 'test'
+  ...
+# Subtest: unrelated calls with identical group remain unrelated
+ok 26 - unrelated calls with identical group remain unrelated
+  ---
+  duration_ms: 0.96458
+  type: 'test'
+  ...
+# Subtest: CLI graph is read-only and returns valid JSON
+ok 27 - CLI graph is read-only and returns valid JSON
+  ---
+  duration_ms: 101.038538
+  type: 'test'
+  ...
+# Subtest: HTML report includes causal evidence and limitations
+ok 28 - HTML report includes causal evidence and limitations
+  ---
+  duration_ms: 15.399512
+  type: 'test'
+  ...
+# Subtest: opt-in disabled by default
+ok 29 - opt-in disabled by default
+  ---
+  duration_ms: 2.80928
+  type: 'test'
+  ...
+# Subtest: rejects arbitrary keys and secret text
+ok 30 - rejects arbitrary keys and secret text
+  ---
+  duration_ms: 1.866555
+  type: 'test'
+  ...
+# Subtest: caller cannot mutate stored event
+ok 31 - caller cannot mutate stored event
+  ---
+  duration_ms: 0.320645
+  type: 'test'
+  ...
+# Subtest: chain and trusted head
+ok 32 - chain and trusted head
+  ---
+  duration_ms: 3.789484
+  type: 'test'
+  ...
+# Subtest: altered body fails
+ok 33 - altered body fails
+  ---
+  duration_ms: 0.724186
+  type: 'test'
+  ...
+# Subtest: deleted/reordered records fail
+ok 34 - deleted/reordered records fail
+  ---
+  duration_ms: 1.377254
+  type: 'test'
+  ...
+# Subtest: valid prefix explicitly incomplete
+ok 35 - valid prefix explicitly incomplete
+  ---
+  duration_ms: 3.434117
+  type: 'test'
+  ...
+# Subtest: invalid lifecycle rejected without poisoning recorder
+ok 36 - invalid lifecycle rejected without poisoning recorder
+  ---
+  duration_ms: 0.845179
+  type: 'test'
+  ...
+# Subtest: invalid retry link rejected
+ok 37 - invalid retry link rejected
+  ---
+  duration_ms: 0.767412
+  type: 'test'
+  ...
+# Subtest: interleaved calls tracked independently
+ok 38 - interleaved calls tracked independently
+  ---
+  duration_ms: 1.551557
+  type: 'test'
+  ...
+# Subtest: incident yields observed lineage and inferred stall
+ok 39 - incident yields observed lineage and inferred stall
+  ---
+  duration_ms: 2.275614
+  type: 'test'
+  ...
+# Subtest: same tool category alone is not a retry chain
+ok 40 - same tool category alone is not a retry chain
+  ---
+  duration_ms: 1.344895
+  type: 'test'
+  ...
+# Subtest: branching retries are not a linear chain
+ok 41 - branching retries are not a linear chain
+  ---
+  duration_ms: 1.171813
+  type: 'test'
+  ...
+# Subtest: advancement suppresses possible stall
+ok 42 - advancement suppresses possible stall
+  ---
+  duration_ms: 0.951389
+  type: 'test'
+  ...
+# Subtest: missing progress has explicit caveat
+ok 43 - missing progress has explicit caveat
+  ---
+  duration_ms: 0.906561
+  type: 'test'
+  ...
+# Subtest: recovery is not proof of mission success
+ok 44 - recovery is not proof of mission success
+  ---
+  duration_ms: 0.699489
+  type: 'test'
+  ...
+# Subtest: comparison ignores random IDs
+ok 45 - comparison ignores random IDs
+  ---
+  duration_ms: 5.876472
+  type: 'test'
+  ...
+# Subtest: save/load, exclusive creation and mode
+ok 46 - save/load, exclusive creation and mode
+  ---
+  duration_ms: 3.270699
+  type: 'test'
+  ...
+# Subtest: rejects symlink input and output
+ok 47 - rejects symlink input and output
+  ---
+  duration_ms: 0.91214
+  type: 'test'
+  ...
+# Subtest: malformed, invalid UTF-8 and truncated line rejected
+ok 48 - malformed, invalid UTF-8 and truncated line rejected
+  ---
+  duration_ms: 1.362852
+  type: 'test'
+  ...
+# Subtest: oversized and directory inputs rejected
+ok 49 - oversized and directory inputs rejected
+  ---
+  duration_ms: 24.353751
+  type: 'test'
+  ...
+# Subtest: monotonic clock enforcement
+ok 50 - monotonic clock enforcement
+  ---
+  duration_ms: 0.298732
+  type: 'test'
+  ...
+# Subtest: report offline and contains evidence
+ok 51 - report offline and contains evidence
+  ---
+  duration_ms: 2.244356
+  type: 'test'
+  ...
+# Subtest: real CLI replay is read-only and verify fails on corruption
+ok 52 - real CLI replay is read-only and verify fails on corruption
+  ---
+  duration_ms: 358.753208
+  type: 'test'
+  ...
+# Subtest: journal persists a valid prefix before explicit close
+ok 53 - journal persists a valid prefix before explicit close
+  ---
+  duration_ms: 11.65747
+  type: 'test'
+  ...
+# Subtest: disabled journal never creates a file
+ok 54 - disabled journal never creates a file
+  ---
+  duration_ms: 0.440326
+  type: 'test'
+  ...
+# Subtest: old observed checkpoint does not establish final progress
+ok 55 - old observed checkpoint does not establish final progress
+  ---
+  duration_ms: 0.394166
+  type: 'test'
+  ...
+# Subtest: dashboard catalogs both protocols and unknown outcome
+ok 56 - dashboard catalogs both protocols and unknown outcome
+  ---
+  duration_ms: 10.801905
+  type: 'test'
+  ...
+# Subtest: dashboard integrity does not claim independent trust
+ok 57 - dashboard integrity does not claim independent trust
+  ---
+  duration_ms: 1.530966
+  type: 'test'
+  ...
+# Subtest: dashboard retains causal hypotheses and explicit source references
+ok 58 - dashboard retains causal hypotheses and explicit source references
+  ---
+  duration_ms: 4.248079
+  type: 'test'
+  ...
+# Subtest: dashboard comparison retains both separate evidence namespaces
+ok 59 - dashboard comparison retains both separate evidence namespaces
+  ---
+  duration_ms: 105.684368
+  type: 'test'
+  ...
+# Subtest: dashboard identical mission IDs remain separate catalog slots
+ok 60 - dashboard identical mission IDs remain separate catalog slots
+  ---
+  duration_ms: 5.871234
+  type: 'test'
+  ...
+# Subtest: dashboard rejects corrupt trace before writing output
+ok 61 - dashboard rejects corrupt trace before writing output
+  ---
+  duration_ms: 33.638831
+  type: 'test'
+  ...
+# Subtest: dashboard rejects ambiguous duplicate fields and symlink
+ok 62 - dashboard rejects ambiguous duplicate fields and symlink
+  ---
+  duration_ms: 1.935279
+  type: 'test'
+  ...
+# Subtest: dashboard bounds catalog and validates policy pairing
+ok 63 - dashboard bounds catalog and validates policy pairing
+  ---
+  duration_ms: 5.142561
+  type: 'test'
+  ...
+# Subtest: dashboard HTML protects raw-text payload and pins executable code with CSP
+ok 64 - dashboard HTML protects raw-text payload and pins executable code with CSP
+  ---
+  duration_ms: 3.848213
+  type: 'test'
+  ...
+# Subtest: dashboard writes exclusively with private mode and leaves sources unchanged
+ok 65 - dashboard writes exclusively with private mode and leaves sources unchanged
+  ---
+  duration_ms: 6.454678
+  type: 'test'
+  ...
+# Subtest: dashboard real CLI returns output summary and rejects incorrect argument count
+ok 66 - dashboard real CLI returns output summary and rejects incorrect argument count
+  ---
+  duration_ms: 148.612831
+  type: 'test'
+  ...
+# Subtest: dashboard renders deterministically and excludes source file paths
+ok 67 - dashboard renders deterministically and excludes source file paths
+  ---
+  duration_ms: 6.262636
+  type: 'test'
+  ...
+# Subtest: regression recovery meets absolute acceptance without claiming causal improvement
+ok 68 - regression recovery meets absolute acceptance without claiming causal improvement
+  ---
+  duration_ms: 6.690954
+  type: 'test'
+  ...
+# Subtest: regression failed candidate triggers completion, error and blockage checks
+ok 69 - regression failed candidate triggers completion, error and blockage checks
+  ---
+  duration_ms: 2.320772
+  type: 'test'
+  ...
+# Subtest: regression incomplete candidate remains inconclusive despite zero errors
+ok 70 - regression incomplete candidate remains inconclusive despite zero errors
+  ---
+  duration_ms: 2.362996
+  type: 'test'
+  ...
+# Subtest: regression incomplete prefix exceeding cap fails as lower bound
+ok 71 - regression incomplete prefix exceeding cap fails as lower bound
+  ---
+  duration_ms: 2.586965
+  type: 'test'
+  ...
+# Subtest: regression faster failed run never earns efficiency pass
+ok 72 - regression faster failed run never earns efficiency pass
+  ---
+  duration_ms: 2.423096
+  type: 'test'
+  ...
+# Subtest: regression failed baseline cannot establish efficiency of recovered candidate
+ok 73 - regression failed baseline cannot establish efficiency of recovered candidate
+  ---
+  duration_ms: 1.646581
+  type: 'test'
+  ...
+# Subtest: regression incomplete baseline cannot establish efficiency
+ok 74 - regression incomplete baseline cannot establish efficiency
+  ---
+  duration_ms: 1.442933
+  type: 'test'
+  ...
+# Subtest: regression completed relative elapsed and tool caps detect actual deltas
+ok 75 - regression completed relative elapsed and tool caps detect actual deltas
+  ---
+  duration_ms: 0.665777
+  type: 'test'
+  ...
+# Subtest: regression equality at threshold passes and negative delta is descriptive
+ok 76 - regression equality at threshold passes and negative delta is descriptive
+  ---
+  duration_ms: 1.48669
+  type: 'test'
+  ...
+# Subtest: regression protocol and scenario mismatch refused
+ok 77 - regression protocol and scenario mismatch refused
+  ---
+  duration_ms: 3.247814
+  type: 'test'
+  ...
+# Subtest: regression invalid policy rejects empty, extra fields, invalid thresholds and getters
+ok 78 - regression invalid policy rejects empty, extra fields, invalid thresholds and getters
+  ---
+  duration_ms: 0.309088
+  type: 'test'
+  ...
+# Subtest: regression trusted heads verified independently on each trace
+ok 79 - regression trusted heads verified independently on each trace
+  ---
+  duration_ms: 1.807665
+  type: 'test'
+  ...
+# Subtest: regression tampering rejected before verdict
+ok 80 - regression tampering rejected before verdict
+  ---
+  duration_ms: 1.507831
+  type: 'test'
+  ...
+# Subtest: regression deterministic output, no mutation, policy digest stable
+ok 81 - regression deterministic output, no mutation, policy digest stable
+  ---
+  duration_ms: 2.536769
+  type: 'test'
+  ...
+# Subtest: regression policy loader rejects duplicate keys, symlinks and oversized inputs
+ok 82 - regression policy loader rejects duplicate keys, symlinks and oversized inputs
+  ---
+  duration_ms: 2.523489
+  type: 'test'
+  ...
+# Subtest: regression trace loader rejects duplicate fields and malformed input
+ok 83 - regression trace loader rejects duplicate fields and malformed input
+  ---
+  duration_ms: 1.450946
+  type: 'test'
+  ...
+# Subtest: regression real CLI exit codes distinguish pass fail inconclusive and invalid
+ok 84 - regression real CLI exit codes distinguish pass fail inconclusive and invalid
+  ---
+  duration_ms: 272.580639
+  type: 'test'
+  ...
+# Subtest: regression strict task caps reject reported mission completion with a failed or cancelled task
+ok 85 - regression strict task caps reject reported mission completion with a failed or cancelled task
+  ---
+  duration_ms: 4.436573
+  type: 'test'
+  ...
+# Subtest: RC protocol 1 rejects duplicate field consistently
+ok 86 - RC protocol 1 rejects duplicate field consistently
+  ---
+  duration_ms: 54.077779
+  type: 'test'
+  ...
+# Subtest: RC protocol 1 rejects BOM consistently
+ok 87 - RC protocol 1 rejects BOM consistently
+  ---
+  duration_ms: 53.539814
+  type: 'test'
+  ...
+# Subtest: RC protocol 1 rejects ambiguous whitespace consistently
+ok 88 - RC protocol 1 rejects ambiguous whitespace consistently
+  ---
+  duration_ms: 75.369737
+  type: 'test'
+  ...
+# Subtest: RC protocol 2 rejects duplicate field consistently
+ok 89 - RC protocol 2 rejects duplicate field consistently
+  ---
+  duration_ms: 59.498962
+  type: 'test'
+  ...
+# Subtest: RC protocol 2 rejects BOM consistently
+ok 90 - RC protocol 2 rejects BOM consistently
+  ---
+  duration_ms: 49.987479
+  type: 'test'
+  ...
+# Subtest: RC protocol 2 rejects ambiguous whitespace consistently
+ok 91 - RC protocol 2 rejects ambiguous whitespace consistently
+  ---
+  duration_ms: 41.750174
+  type: 'test'
+  ...
+# Subtest: RC version is consistent with package metadata
+ok 92 - RC version is consistent with package metadata
+  ---
+  duration_ms: 42.115017
+  type: 'test'
+  ...
+# Subtest: RC real instrumented computation records failure and verified recovery
+ok 93 - RC real instrumented computation records failure and verified recovery
+  ---
+  duration_ms: 58.672381
+  type: 'test'
+  ...
+# Subtest: swarm opt-in disabled
+ok 94 - swarm opt-in disabled
+  ---
+  duration_ms: 1.62638
+  type: 'test'
+  ...
+# Subtest: explicit downstream blockage remains a reference, not proof
+ok 95 - explicit downstream blockage remains a reference, not proof
+  ---
+  duration_ms: 4.281439
+  type: 'test'
+  ...
+# Subtest: completed prerequisites link across agents
+ok 96 - completed prerequisites link across agents
+  ---
+  duration_ms: 2.444409
+  type: 'test'
+  ...
+# Subtest: incomplete mission open task and tool unknown
+ok 97 - incomplete mission open task and tool unknown
+  ---
+  duration_ms: 0.902236
+  type: 'test'
+  ...
+# Subtest: wrong assigned agent rejected without poisoning recorder
+ok 98 - wrong assigned agent rejected without poisoning recorder
+  ---
+  duration_ms: 0.772869
+  type: 'test'
+  ...
+# Subtest: forward, self and duplicate dependency references rejected
+ok 99 - forward, self and duplicate dependency references rejected
+  ---
+  duration_ms: 0.58873
+  type: 'test'
+  ...
+# Subtest: cannot start dependent task before successful prerequisite
+ok 100 - cannot start dependent task before successful prerequisite
+  ---
+  duration_ms: 0.615021
+  type: 'test'
+  ...
+# Subtest: blockage requires explicit direct failed dependency
+ok 101 - blockage requires explicit direct failed dependency
+  ---
+  duration_ms: 0.539006
+  type: 'test'
+  ...
+# Subtest: tool cannot be closed under wrong task or agent
+ok 102 - tool cannot be closed under wrong task or agent
+  ---
+  duration_ms: 0.806831
+  type: 'test'
+  ...
+# Subtest: terminal mission cannot conceal open tasks
+ok 103 - terminal mission cannot conceal open tasks
+  ---
+  duration_ms: 0.6415
+  type: 'test'
+  ...
+# Subtest: schema rejects secrets, extra fields, duplicate agents and accessor data
+ok 104 - schema rejects secrets, extra fields, duplicate agents and accessor data
+  ---
+  duration_ms: 1.171963
+  type: 'test'
+  ...
+# Subtest: hash chain rejects mutation and trusted head mismatch
+ok 105 - hash chain rejects mutation and trusted head mismatch
+  ---
+  duration_ms: 1.119163
+  type: 'test'
+  ...
+# Subtest: snapshot exclusive, no mutation, v1 and v2 isolated
+ok 106 - snapshot exclusive, no mutation, v1 and v2 isolated
+  ---
+  duration_ms: 5.885266
+  type: 'test'
+  ...
+# Subtest: CLI graph is read-only and report links evidence
+ok 107 - CLI graph is read-only and report links evidence
+  ---
+  duration_ms: 218.8056
+  type: 'test'
+  ...
+# Subtest: independent tasks never acquire dependency edges from time adjacency
+ok 108 - independent tasks never acquire dependency edges from time adjacency
+  ---
+  duration_ms: 0.852761
+  type: 'test'
+  ...
+# Subtest: bundled swarm fixtures exercise distinct terminal outcomes
+ok 109 - bundled swarm fixtures exercise distinct terminal outcomes
+  ---
+  duration_ms: 2.894089
+  type: 'test'
+  ...
+# Subtest: TUI validates both protocols and never invents a terminal outcome
+ok 110 - TUI validates both protocols and never invents a terminal outcome
+  ---
+  duration_ms: 8.45982
+  type: 'test'
+  ...
+# Subtest: TUI pinned head and corrupted trace fail closed before rendering
+ok 111 - TUI pinned head and corrupted trace fail closed before rendering
+  ---
+  duration_ms: 4.232554
+  type: 'test'
+  ...
+# Subtest: TUI findings jump and cycle through exact evidence then return
+ok 112 - TUI findings jump and cycle through exact evidence then return
+  ---
+  duration_ms: 1.174437
+  type: 'test'
+  ...
+# Subtest: TUI error filter and evidence jump restore full timeline
+ok 113 - TUI error filter and evidence jump restore full timeline
+  ---
+  duration_ms: 5.158616
+  type: 'test'
+  ...
+# Subtest: TUI dependency links and task status retain source references
+ok 114 - TUI dependency links and task status retain source references
+  ---
+  duration_ms: 3.268956
+  type: 'test'
+  ...
+# Subtest: TUI policy views retain verdict and separate baseline evidence
+ok 115 - TUI policy views retain verdict and separate baseline evidence
+  ---
+  duration_ms: 37.409187
+  type: 'test'
+  ...
+# Subtest: TUI empty list and navigation bounds remain safe
+ok 116 - TUI empty list and navigation bounds remain safe
+  ---
+  duration_ms: 1.461431
+  type: 'test'
+  ...
+# Subtest: TUI output fits small and large terminal geometries without control injection
+ok 117 - TUI output fits small and large terminal geometries without control injection
+  ---
+  duration_ms: 1.719021
+  type: 'test'
+  ...
+# Subtest: TUI scrolling reveals long evidence details
+ok 118 - TUI scrolling reveals long evidence details
+  ---
+  duration_ms: 2.716491
+  type: 'test'
+  ...
+# Subtest: TUI preview CLI read-only; interactive command rejects non-terminal
+ok 119 - TUI preview CLI read-only; interactive command rejects non-terminal
+  ---
+  duration_ms: 146.035326
+  type: 'test'
+  ...
+# Subtest: TUI interactive redraw and quit restore raw mode and alternate screen
+ok 120 - TUI interactive redraw and quit restore raw mode and alternate screen
+  ---
+  duration_ms: 6.541067
+  type: 'test'
+  ...
+# Subtest: TUI signal cleanup restores prior raw mode
+ok 121 - TUI signal cleanup restores prior raw mode
+  ---
+  duration_ms: 4.293818
+  type: 'test'
+  ...
+1..121
+# tests 121
+# suites 0
+# pass 121
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1188.316348

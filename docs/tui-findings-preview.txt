@@ -1,0 +1,30 @@
+AFR / FLIGHT RECORDER | FAILED
+Protocol 2 | 15 events | Integrity: valid | COMPLETE
+Anchor: not_checked | Local / read-only
+1:timeline  2:[FINDINGS]  3:links  4:tasks
+----------------------------------------------------------------------------------------------------
+> declared_blockage [observed_reference]       | Declared protocol reference.                       
+  declared_blockage [observed_reference]       | The producer explicitly linked the blockage; this d
+                                               | oes not establish real-world root cause.           
+                                               | Inspect the referenced events.                     
+                                               | Evidence: #6 #7 #12 #13                            
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+                                               |                                                    
+findings: 1/2 | detail 1/5
+Tab/1-5 view | Up/Down select | Enter evidence | n next | b back
+f errors | Left/Right detail scroll | Home/End | q quit
