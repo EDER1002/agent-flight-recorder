@@ -6,9 +6,19 @@
 
 **1.0.0-rc.3 · Node.js 22+ · MIT · Zero runtime dependencies**
 
+[![Version](https://img.shields.io/badge/version-1.0.0--rc.3-blue)](https://github.com/EDER1002/agent-flight-recorder/releases/tag/v1.0.0-rc.3)
+[![License](https://img.shields.io/badge/license-MIT-brightgreen)](LICENSE)
+[![Tests](https://img.shields.io/badge/tests-124%20passed-brightgreen)](docs/TEST_RESULTS.md)
+[![CI](https://github.com/EDER1002/agent-flight-recorder/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/EDER1002/agent-flight-recorder/actions)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-43853D)](https://nodejs.org/)
+![Dependencies](https://img.shields.io/badge/dependencies-0-blue)
+![Status](https://img.shields.io/badge/status-prerelease-orange)
+![Privacy](https://img.shields.io/badge/privacy-offline--first-blueviolet)
+
+
 > **Prerelease.** No automatic monitoring, no live agent adapter, no cloud service, and no security certification. AFR supports explicit instrumentation and bundled synthetic scenarios. This is not an agent, memory system or replacement for a certified forensic process.
 
-[Quick start](#quick-start) · [Features](#what-afr-does) · [Architecture](docs/ARCHITECTURE.md) · [Security](SECURITY.md) · [Validation](docs/TEST_RESULTS.md) · [Roadmap](docs/ROADMAP.md)
+[Quick start](#quick-start) · [Features](#what-afr-does) · [Architecture](docs/ARCHITECTURE.md) · [Security](SECURITY.md) · [Validation](docs/TEST_RESULTS.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/EDER1002/agent-flight-recorder/releases)
 
 ## Inspect the evidence, not just the logs
 
